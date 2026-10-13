@@ -216,7 +216,7 @@ Open the output, make the changes on the **Content** tab, and click **Save**. Co
   - `authors_left`: the author or authors have left the University
   - `is_review`: the output is a review or survey article
   - `part_of_ics`: the output underpins an Impact Case Study
-- **Internal notes:** short notes for the organisers, visible to organisers and reviewers but never to authors.
+- **Internal notes:** short notes for the organisers, visible to organisers and yourself but never to reviewers.
 
 Every change is recorded in the output's **History** tab.
 
