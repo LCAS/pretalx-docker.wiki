@@ -114,9 +114,9 @@ Each output record is made up of:
 | **100 words impact statement** | Optional; at most 100 words |
 | **Comments** | Optional; the author's private note to the organisers. Visible to the organisers only, so you will not see it. |
 
-Most outputs are submitted by authors themselves through the **Submit an output** link on the public page. You may also add outputs on an author's behalf (section 6.2).
+Many outputs are submitted by authors themselves through the **Submit an output** link on the public page or by the organisers. You may also add outputs on an author's behalf (section 6.2).
 
-The Output PDF, figshare ID, self-assessment and impact statement are all **visible to reviewers**, so their accuracy matters.
+The Output PDF, figshare ID and impact statement are all **visible to reviewers**, so their accuracy matters. The self assessment is hidden from reviewers.
 
 ---
 
