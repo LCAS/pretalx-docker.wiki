@@ -85,7 +85,7 @@ Some screens still use the original conference wording, such as "session", "sess
 
 You log in with your **University of Lincoln account**, via single sign-on.
 
-1. Go to **https://ref11.zrok.lcas.group/orga/event/ref-uoa11-review-2026/
+1. Go to **https://ref11.zrok.lcas.group/orga/event/ref-uoa11-review-2026/**
 2. Click the blue **Login with Keycloak** button.
 3. Sign in with your University email address and password.
 4. You are returned to the review round's dashboard.
