@@ -9,7 +9,7 @@
 
 ## 1. Your role in the system
 
-As a member of the **Central REF team (limited)**, you support the UoA11 output review by managing the outputs themselves: checking and completing their records, keeping files and metadata correct, managing authors, monitoring progress, and producing data exports.
+As a member of the **Central REF team**, you support the UoA11 output review by managing the outputs themselves: checking and completing their records, keeping files and metadata correct, managing authors, monitoring progress, and producing data exports.
 
 You **cannot review outputs**: you cannot write reviews or read individual reviews on an output's page.
 
